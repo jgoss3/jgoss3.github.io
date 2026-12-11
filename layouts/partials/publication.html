@@ -23,3 +23,14 @@
 </ul>
 </details>
 {{ end }}
+
+{{ with .context.coverage }}
+<details style="margin:0 0 10px; padding-left: 5px;">
+<summary style="cursor:pointer; color:#267CB9; font-size:0.9em;">Selected Coverage</summary>
+<ul style="margin:5px 0 0 10px; padding-left: 10px; font-size:0.9em;">
+{{ range . }}
+<li style="margin:2px 0;">{{ with .prefix }}{{ . }} {{ end }}<em>{{ .outlet }}</em>{{ range .links }} [<a href="{{ .url }}" target="_blank">{{ .text }}</a>]{{ end }}</li>
+{{ end }}
+</ul>
+</details>
+{{ end }}
