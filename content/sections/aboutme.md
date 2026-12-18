@@ -2,4 +2,4 @@ I'm a PhD student in Economics at the University of Wisconsin–Madison, where I
 
 Before graduate school, I worked as a research analyst at the Federal Reserve Bank of New York after graduating from UW–Madison.
 
-__[Curriculum Vitae](goss_cv.pdf)__
+<strong><a href="goss_cv.pdf" target="_blank">CV</a></strong>
